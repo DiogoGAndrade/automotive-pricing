@@ -83,6 +83,6 @@ the originally preferred country scope.
 
 | Source | Finding |
 |---|---|
-| EEA passenger-car CO2 monitoring (https://co2cars.apps.eea.europa.eu/) | **Blocked by an outage.** `discodata.eea.europa.eu` and `sdi.eea.europa.eu` returned HTTP 503 ("temporary disruption") on repeated tries; the app host failed the TLS handshake. No data was retrieved, so no schema claim is made here. The catalogue lists final datasets up to 2024. EEA content is CC BY with third-party exceptions. Retry in the next milestone. |
+| EEA passenger-car CO2 monitoring (https://co2cars.apps.eea.europa.eu/) | **Blocked by an outage.** `discodata.eea.europa.eu` and `sdi.eea.europa.eu` returned HTTP 503 ("temporary disruption") on repeated tries; the app host failed the TLS handshake. No data was retrieved, so no schema claim is made here. The catalogue lists final datasets up to 2024. EEA content is CC BY with third-party exceptions. Not retried since. |
 | ADEME historical files on data.gouv.fr ("Émissions de CO2 et de polluants des véhicules commercialisés en France") | Cover 2001 to 2015. The 2015 file was opened: technical and emission fields, **no price column**. The 2014 download link returned 404. So there is no price history from this source. |
 | ECB `CAR` series | Country-level registration counts. Series metadata names ACEA as provider for at least the unadjusted series, and ECB free reuse excludes third-party data without the originator's permission. Not needed given Eurostat. |
