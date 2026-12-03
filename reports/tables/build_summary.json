@@ -1,0 +1,12 @@
+{
+  "ademe_rows": 3604,
+  "eurostat_registration_cells": 2850,
+  "eurostat_hicp_cells": 392,
+  "sdes_fuel_year_cells": 49,
+  "rdw": {
+    "vehicle_rows_downloaded": 2457893,
+    "vehicle_rows_unique": 2457893,
+    "rows_written": 2457893,
+    "rows_without_fuel": 11
+  }
+}

@@ -1,0 +1,82 @@
+dimension,value,model,unique_rows,mae_eur,median_ae_eur,mape
+powertrain,BEV,boosting,79,8399.37,3816.64,0.11804
+powertrain,Diesel ICE,boosting,147,3996.63,2966.31,0.101643
+powertrain,HEV,boosting,231,4984.14,3219.65,0.127933
+powertrain,Other,boosting,14,2444.43,2090.61,0.134641
+powertrain,PHEV,boosting,62,6279.56,4397.31,0.0783014
+powertrain,Petrol ICE,boosting,297,18726.9,2845.7,0.127256
+powertrain,BEV,median,79,26901.1,12261.5,0.30633
+powertrain,Diesel ICE,median,147,7313.35,6311.45,0.187072
+powertrain,HEV,median,231,19303.4,17320,0.594815
+powertrain,Other,median,14,19159,19052,1.00762
+powertrain,PHEV,median,62,38413.4,19056.5,0.361256
+powertrain,Petrol ICE,median,297,44812.5,12927,0.485441
+powertrain,BEV,ridge,79,9496.43,4861.9,0.133276
+powertrain,Diesel ICE,ridge,147,4044.25,3143.41,0.103048
+powertrain,HEV,ridge,231,5713.94,3454.84,0.137378
+powertrain,Other,ridge,14,1698.62,1105.55,0.0929899
+powertrain,PHEV,ridge,62,9550.67,6005.55,0.114036
+powertrain,Petrol ICE,ridge,297,19546.6,3377.57,0.134516
+body,BERLINE,boosting,284,4242.12,2827.15,0.128925
+body,BREAK,boosting,80,6143.2,2777.46,0.0798864
+body,CABRIOLET,boosting,41,85543.7,8912.26,0.200709
+body,COMBISPACE,boosting,47,2955.46,2806.45,0.088597
+body,COUPE,boosting,38,35657.6,24574.1,0.258844
+body,MINIBUS,boosting,45,5354.25,3557.55,0.119354
+body,MINISPACE,boosting,3,1520.67,1202.09,0.0462128
+body,MONOSPACE,boosting,4,4218.77,3386.46,0.0754136
+body,MONOSPACE COMPACT,boosting,15,3776.45,3831.54,0.111722
+body,TS TERRAINS/CHEMINS,boosting,273,5023.47,2933.31,0.0938905
+body,BERLINE,median,284,21051.8,16668,0.696968
+body,BREAK,median,80,31770.6,18736,0.428748
+body,CABRIOLET,median,41,151713,40352,0.515699
+body,COMBISPACE,median,47,5732.44,5016,0.18912
+body,COUPE,median,38,108153,82555,0.616914
+body,MINIBUS,median,45,8007.79,7497,0.169237
+body,MINISPACE,median,3,8733.9,11870,0.329433
+body,MONOSPACE,median,4,15211.8,16563.5,0.277144
+body,MONOSPACE COMPACT,median,15,3690.88,1488,0.124229
+body,TS TERRAINS/CHEMINS,median,273,14637,7920,0.265541
+body,BERLINE,ridge,284,5056.78,3360.82,0.141998
+body,BREAK,ridge,80,7448.34,3345.09,0.0879434
+body,CABRIOLET,ridge,41,86588.9,14247.4,0.196397
+body,COMBISPACE,ridge,47,2303.2,2102.82,0.0706603
+body,COUPE,ridge,38,42550,26337.4,0.267213
+body,MINIBUS,ridge,45,5742.16,5432.91,0.129543
+body,MINISPACE,ridge,3,2141.58,2162.01,0.0762972
+body,MONOSPACE,ridge,4,5112.58,6041.05,0.0923859
+body,MONOSPACE COMPACT,ridge,15,2918.85,2637.83,0.081774
+body,TS TERRAINS/CHEMINS,ridge,273,5309.7,3489.37,0.106922
+price_band,25-40k,boosting,293,2842.01,2255.64,0.0865934
+price_band,40-60k,boosting,231,4516.8,3172.02,0.0929407
+price_band,60-100k,boosting,81,10013.1,6634.31,0.135615
+price_band,<25k,boosting,139,2939.36,2805.24,0.174011
+price_band,>=100k,boosting,86,61536.2,19941.8,0.190006
+price_band,25-40k,median,293,6335.83,5794,0.209596
+price_band,40-60k,median,231,8817.3,7714.53,0.174163
+price_band,60-100k,median,81,34000.2,31370,0.457706
+price_band,<25k,median,139,20897.1,20890,1.20177
+price_band,>=100k,median,86,163565,110237,0.74441
+price_band,25-40k,ridge,293,3127.81,2629.39,0.0937695
+price_band,40-60k,ridge,231,4839.45,3775.05,0.0999401
+price_band,60-100k,ridge,81,12309,9659.53,0.167721
+price_band,<25k,ridge,139,2883.21,2831.69,0.17558
+price_band,>=100k,ridge,86,65741.1,24365.5,0.199801
+make_group,BMW,boosting,134,9110.91,4277.05,0.114661
+make_group,FIAT,boosting,56,4118.17,4013.72,0.247078
+make_group,KIA,boosting,65,2730.06,1767.53,0.0685632
+make_group,PORSCHE,boosting,53,18851.7,13881.7,0.12491
+make_group,RENAULT,boosting,83,3479.02,2711.04,0.100224
+make_group,other makes,boosting,439,12462.4,2667.55,0.113343
+make_group,BMW,median,134,27638.2,19863,0.339626
+make_group,FIAT,median,56,22065.7,22683,1.3629
+make_group,KIA,median,65,10676.5,8820,0.383909
+make_group,PORSCHE,median,53,109695,109761,0.716902
+make_group,RENAULT,median,83,8086.43,7317.97,0.281506
+make_group,other makes,median,439,26196.7,9332.47,0.368189
+make_group,BMW,ridge,134,10076.3,6077.09,0.137932
+make_group,FIAT,ridge,56,4277.83,3925.34,0.253024
+make_group,KIA,ridge,65,3399.33,2883.21,0.100463
+make_group,PORSCHE,ridge,53,22516.8,19074.3,0.151808
+make_group,RENAULT,ridge,83,3778.55,3251.78,0.104283
+make_group,other makes,ridge,439,13139.3,2911.21,0.113555

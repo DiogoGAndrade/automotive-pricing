@@ -1,0 +1,69 @@
+{
+  "model family": {
+    "model_cells": 6957,
+    "analysable_cells": 2377,
+    "registrations_in_cells": 2452398,
+    "registrations_analysable_share": 0.9713,
+    "registrations_without_size_band_or_dropped": 5495,
+    "lagged_panel_rows": 1636,
+    "lagged_panel_models": 537,
+    "lagged_panel_registration_share": 0.8599,
+    "launch_year_rows": 210,
+    "segment_proxy": {
+      "price_variance_explained_beyond_year_powertrain": 0.5763016423199001,
+      "models_with_one_band_across_years": 0.9468289557975657,
+      "models_seen_in_2plus_years": 1561
+    },
+    "spearman_within_segment": {
+      "lagged_price": {
+        "segments": 86,
+        "median_rho": -0.11787776089987997,
+        "weighted_mean_rho": -0.1415097349810912,
+        "share_negative": 0.686046511627907
+      },
+      "same_year_price_descriptive_only": {
+        "segments": 110,
+        "median_rho": -0.14798095025365016,
+        "weighted_mean_rho": -0.14422273362672786,
+        "share_negative": 0.6818181818181818
+      }
+    },
+    "verdict": "sensitive to specification",
+    "failing": [
+      "S3",
+      "S4"
+    ]
+  },
+  "commercial name": {
+    "model_cells": 9458,
+    "analysable_cells": 2845,
+    "registrations_in_cells": 2452300,
+    "registrations_analysable_share": 0.9626,
+    "registrations_without_size_band_or_dropped": 5593,
+    "lagged_panel_rows": 1820,
+    "lagged_panel_models": 670,
+    "lagged_panel_registration_share": 0.8307,
+    "launch_year_rows": 291,
+    "segment_proxy": {
+      "price_variance_explained_beyond_year_powertrain": 0.57335908179221,
+      "models_with_one_band_across_years": 0.9598214285714286,
+      "models_seen_in_2plus_years": 2240
+    },
+    "spearman_within_segment": {
+      "lagged_price": {
+        "segments": 86,
+        "median_rho": -0.26224156583005187,
+        "weighted_mean_rho": -0.2548499877597784,
+        "share_negative": 0.7441860465116279
+      },
+      "same_year_price_descriptive_only": {
+        "segments": 109,
+        "median_rho": -0.2782608695652174,
+        "weighted_mean_rho": -0.2778255572124373,
+        "share_negative": 0.7706422018348624
+      }
+    },
+    "verdict": "robust within this data",
+    "failing": []
+  }
+}

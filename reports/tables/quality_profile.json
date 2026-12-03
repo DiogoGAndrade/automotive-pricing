@@ -1,0 +1,16 @@
+{
+  "rows": 3604,
+  "exact_duplicate_rows": 1303,
+  "unique_feature_price_rows": 830,
+  "makes": 37,
+  "model_families": 187,
+  "largest_make_row_share": 0.3726,
+  "price_min": 10990.0,
+  "price_median_rows": 41467.0,
+  "price_median_unique": 38830.5,
+  "price_max": 1586530.0,
+  "snapshot_date": "2026-11-15",
+  "nl_vehicles": 2457893,
+  "nl_price_missing_share": 0.00019,
+  "nl_price_below_5000_or_above_1m": 65
+}

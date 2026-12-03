@@ -1,0 +1,15 @@
+id,specification,coefficient,std_error,ci_low,ci_high,p_value,observations,make_clusters,r_squared,unit
+main,"levels: price t-1, share t",-0.571071,0.2665,-1.0934,-0.0487413,0.0321245,1636,47,0.283115,model family
+diff,first difference,-0.97007,0.322752,-1.60265,-0.337488,0.00265037,1637,47,0.0817367,model family
+S1,levels + log number of variants t-1,-1.05107,0.262054,-1.56469,-0.537458,6.0486e-05,1636,47,0.37986,model family
+S2 levels,"levels, without 2019",-0.642057,0.266026,-1.16346,-0.120655,0.0157996,1406,47,0.278823,model family
+S2 diff,"first difference, without 2019",-1.14195,0.353523,-1.83484,-0.449059,0.00123701,1406,47,0.0847944,model family
+S3,"levels, without launch years",-0.54244,0.277674,-1.08667,0.00179025,0.0507584,1427,44,0.286228,model family
+S4,"levels, without BMW, Mercedes-Benz, Lexus",-0.509823,0.323416,-1.14371,0.124062,0.114941,1342,44,0.284107,model family
+main,"levels: price t-1, share t",-1.03347,0.308237,-1.6376,-0.429333,0.000799892,1819,47,0.329838,commercial name
+diff,first difference,-1.08849,0.347304,-1.76919,-0.407785,0.00172378,1820,47,0.0950517,commercial name
+S1,levels + log number of variants t-1,-1.19728,0.295673,-1.77679,-0.617771,5.13633e-05,1819,47,0.395773,commercial name
+S2 levels,"levels, without 2019",-1.08881,0.307094,-1.69071,-0.486919,0.000391821,1563,47,0.318483,commercial name
+S2 diff,"first difference, without 2019",-1.20507,0.406959,-2.00269,-0.407442,0.00306491,1563,47,0.0951318,commercial name
+S3,"levels, without launch years",-1.01445,0.329393,-1.66005,-0.368854,0.00207166,1528,44,0.328429,commercial name
+S4,"levels, without BMW, Mercedes-Benz, Lexus",-0.793302,0.356003,-1.49105,-0.0955482,0.0258568,1465,44,0.302415,commercial name

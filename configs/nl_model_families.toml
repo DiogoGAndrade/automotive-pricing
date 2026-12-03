@@ -1,0 +1,174 @@
+# Dutch commercial names -> model family (nameplate). Deterministic rules, no similarity.
+#
+# Policy
+#   * Trim, power, battery and body-style text rolls up into the nameplate.
+#   * Distinct nameplates stay apart (Yaris / Yaris Cross, Ceed / XCeed, C3 / C3 Aircross).
+#   * Separately named performance models stay apart (BMW M3, Audi RS3).
+#   * Powertrain is a separate analysis dimension, so electric and combustion cars that share
+#     a nameplate share a family but never a cell.
+#   * Anything not covered keeps its own name and is marked "unmapped".
+#
+# nameplates: matched as a leading run of whole words (longest wins); trailing "+" ignored.
+# aliases:    leading words -> family.
+# regex:      [pattern, family] pairs, tried only when no nameplate or alias matched.
+#
+# Status: written by the assistant and audited by the assistant (docs/family_audit.md).
+# NOT checked by an independent person.
+
+[VOLKSWAGEN]
+nameplates = ["POLO", "GOLF", "TIGUAN", "T ROC", "UP", "T CROSS", "TAIGO", "PASSAT", "TAYRON",
+  "ARTEON", "MULTIVAN", "CADDY", "CRAFTER", "TOURAN", "TOUAREG", "SHARAN", "TRANSPORTER",
+  "CARAVELLE", "ID 3", "ID 4", "ID 5", "ID 7", "ID BUZZ"]
+aliases = { "E GOLF" = "GOLF", "E UP" = "UP" }
+
+[KIA]
+nameplates = ["NIRO", "PICANTO", "CEED", "STONIC", "SPORTAGE", "EV2", "EV3", "EV4", "EV5",
+  "EV6", "EV9", "PROCEED", "XCEED", "RIO", "SORENTO", "SOUL"]
+aliases = { "E NIRO" = "NIRO", "E SOUL" = "SOUL" }
+
+[TOYOTA]
+nameplates = ["YARIS", "YARIS CROSS", "COROLLA", "COROLLA CROSS", "AYGO", "AYGO X", "C HR",
+  "RAV4", "BZ4X", "PROACE", "PROACE CITY", "AURIS", "PRIUS", "CAMRY", "HIGHLANDER",
+  "LAND CRUISER", "SUPRA", "MIRAI", "URBAN CRUISER", "PRIUS PLUS"]
+
+[RENAULT]
+nameplates = ["CLIO", "CAPTUR", "MEGANE", "ZOE", "TWINGO", "AUSTRAL", "ARKANA", "4", "5",
+  "SCENIC", "SYMBIOZ", "KADJAR", "ESPACE", "RAFALE", "TALISMAN", "KANGOO", "TRAFIC", "KOLEOS"]
+aliases = { "GRAND SCENIC" = "SCENIC" }
+
+[PEUGEOT]
+nameplates = ["108", "208", "2008", "308", "3008", "408", "508", "5008", "EXPERT", "RIFTER",
+  "TRAVELLER", "BOXER", "PARTNER"]
+aliases = { "E RIFTER" = "RIFTER", "E 208" = "208", "E 2008" = "2008", "E 308" = "308", "E 3008" = "3008", "E 408" = "408", "E 5008" = "5008", "E EXPERT" = "EXPERT" }
+
+[SKODA]
+nameplates = ["OCTAVIA", "KODIAQ", "FABIA", "KAMIQ", "KAROQ", "ENYAQ", "SCALA", "SUPERB",
+  "ELROQ", "CITIGO", "KUSHAQ", "RAPID"]
+
+[BMW]
+nameplates = ["X1", "X2", "X3", "X4", "X5", "X6", "X7", "XM", "Z4", "I3", "I4", "I5", "I7",
+  "I8", "IX", "IX1", "IX2", "IX3", "M2", "M3", "M4", "M5", "M8"]
+aliases = { "I3S" = "I3" }
+# Three-digit designations such as 118I, 320E TOURING or M340D belong to a series.
+regex = [
+  ['M?1\d\d[A-Z]*\b', "1 SERIES"], ['M?2\d\d[A-Z]*\b', "2 SERIES"],
+  ['M?3\d\d[A-Z]*\b', "3 SERIES"], ['M?4\d\d[A-Z]*\b', "4 SERIES"],
+  ['M?5\d\d[A-Z]*\b', "5 SERIES"], ['M?6\d\d[A-Z]*\b', "6 SERIES"],
+  ['M?7\d\d[A-Z]*\b', "7 SERIES"], ['M?8\d\d[A-Z]*\b', "8 SERIES"],
+]
+
+[MERCEDES-BENZ]
+nameplates = ["A", "B", "C", "E", "S", "V", "T", "G", "CLA", "CLE", "CLS", "GLA", "GLB", "GLC",
+  "GLE", "GLS", "SL", "SLC", "EQA", "EQB", "EQC", "EQE", "EQS", "EQV", "SPRINTER", "VITO",
+  "CITAN", "AMG GT", "MARCO POLO"]
+aliases = { "EVITO" = "VITO", "ESPRINTER" = "SPRINTER" }
+regex = [
+  ['A ?\d{3}', "A"], ['B ?\d{3}', "B"], ['C ?\d{3}', "C"], ['E ?\d{3}', "E"], ['S ?\d{3}', "S"],
+]
+
+[VOLVO]
+nameplates = ["XC40", "XC60", "XC90", "V40", "V60", "V90", "S60", "S90", "C40", "EC40", "EX30",
+  "EX40", "EX90", "ES90"]
+
+[HYUNDAI]
+nameplates = ["KONA", "I10", "I20", "I30", "I40", "TUCSON", "BAYON", "INSTER", "IONIQ",
+  "IONIQ5", "IONIQ6", "IONIQ9", "SANTA FE", "NEXO", "STARIA"]
+aliases = { "I 10" = "I10", "I 20" = "I20", "I 30" = "I30", "I 40" = "I40", "IONIQ 5" = "IONIQ5", "IONIQ 6" = "IONIQ6", "IONIQ 9" = "IONIQ9" }
+
+[FORD]
+nameplates = ["FOCUS", "FIESTA", "KUGA", "PUMA", "MUSTANG", "MUSTANG MACH E", "EXPLORER",
+  "ECOSPORT", "MONDEO", "TRANSIT", "TRANSIT CUSTOM", "TOURNEO CUSTOM", "TOURNEO CONNECT",
+  "TOURNEO COURIER", "CAPRI", "KA", "S MAX", "GALAXY", "EDGE", "RANGER", "BRONCO"]
+
+[OPEL]
+nameplates = ["CORSA", "CROSSLAND", "MOKKA", "ASTRA", "GRANDLAND", "KARL", "FRONTERA",
+  "INSIGNIA", "VIVARO", "ADAM", "AMPERA E", "COMBO", "ZAFIRA", "MOVANO", "ROCKS"]
+
+[TESLA]
+nameplates = ["MODEL 3", "MODEL Y", "MODEL S", "MODEL X"]
+
+[AUDI]
+nameplates = ["A1", "A3", "A4", "A5", "A6", "A7", "A8", "Q2", "Q3", "Q4", "Q5", "Q6", "Q7", "Q8",
+  "E TRON", "E TRON GT", "TT", "R8", "S3", "S4", "S5", "S6", "RS3", "RS4", "RS5", "RS6", "RS7",
+  "SQ2", "SQ5", "SQ6", "SQ7", "SQ8", "RS Q3", "RS Q8"]
+aliases = { "RS 3" = "RS3", "RS 4" = "RS4", "RS 5" = "RS5", "RS 6" = "RS6" }
+
+[CITROEN]
+nameplates = ["C1", "C3", "C3 AIRCROSS", "C4", "C4 X", "C4 CACTUS", "C4 SPACETOURER",
+  "C4 PICASSO", "C5 AIRCROSS", "C5 X", "BERLINGO", "JUMPY", "JUMPER", "AMI", "SPACETOURER"]
+aliases = { "E C3" = "C3", "E C3 AIRCROSS" = "C3 AIRCROSS", "E C4" = "C4", "E C4 X" = "C4 X", "E BERLINGO" = "BERLINGO", "E JUMPY" = "JUMPY" }
+
+[MAZDA]
+# Mazda2 Hybrid is a different car (Toyota Yaris based) sold alongside the Mazda2.
+nameplates = ["MAZDA2", "MAZDA2 HYBRID", "MAZDA3", "MAZDA6", "CX 3", "CX 5", "CX 30", "CX 60", "CX 80", "MX 5",
+  "MX 30", "6E"]
+
+[NISSAN]
+nameplates = ["QASHQAI", "MICRA", "JUKE", "LEAF", "ARIYA", "X TRAIL", "E NV200", "TOWNSTAR"]
+
+[SEAT]
+nameplates = ["IBIZA", "ARONA", "ATECA", "LEON", "TARRACO", "MII", "ALHAMBRA", "TOLEDO"]
+aliases = { "E MII" = "MII" }
+
+[CUPRA]
+nameplates = ["BORN", "TAVASCAN", "TERRAMAR", "FORMENTOR", "LEON", "ATECA"]
+
+[SUZUKI]
+nameplates = ["SWIFT", "IGNIS", "VITARA", "CELERIO", "SWACE", "BALENO", "JIMNY", "ACROSS",
+  "S CROSS", "SPLASH"]
+aliases = { "SX4" = "S CROSS" }
+
+[MINI]
+# The family is the body nameplate; "Cooper" and "One" on their own are hatch trims.
+nameplates = ["COUNTRYMAN", "CLUBMAN", "ACEMAN", "PACEMAN"]
+aliases = { "COOPER" = "HATCH", "ONE" = "HATCH", "JCW" = "JCW BODY UNKNOWN", "JOHN COOPER WORKS" = "JCW BODY UNKNOWN", "JCW COUNTRYMAN" = "COUNTRYMAN", "JCW ACEMAN" = "ACEMAN" }
+
+[DACIA]
+nameplates = ["SANDERO", "DUSTER", "JOGGER", "SPRING", "BIGSTER", "LOGAN", "LODGY", "DOKKER"]
+
+[FIAT]
+nameplates = ["500", "500X", "500L", "PANDA", "600", "TIPO", "DUCATO", "PUNTO", "ULYSSE",
+  "ABARTH 500", "DOBLO", "SCUDO"]
+aliases = { "E DUCATO" = "DUCATO", "E SCUDO" = "SCUDO" }
+
+[MITSUBISHI]
+nameplates = ["SPACE STAR", "OUTLANDER", "ECLIPSE CROSS", "ASX", "COLT", "GRANDIS"]
+
+[MG]
+nameplates = ["ZS", "MG3", "MG4", "MG5", "EHS", "HS", "MARVEL R", "S5", "CYBERSTER"]
+
+[POLESTAR]
+nameplates = ["2", "3", "4"]
+
+[PORSCHE]
+nameplates = ["CAYENNE", "MACAN", "TAYCAN", "PANAMERA", "911", "718"]
+
+[LAND-ROVER]
+make = "LAND ROVER"
+nameplates = ["RANGE ROVER", "RANGE ROVER SPORT", "RANGE ROVER EVOQUE", "RANGE ROVER VELAR",
+  "DEFENDER", "DISCOVERY", "DISCOVERY SPORT"]
+
+[JEEP]
+nameplates = ["AVENGER", "COMPASS", "RENEGADE", "WRANGLER", "GRAND CHEROKEE", "CHEROKEE"]
+
+[BYD]
+nameplates = ["ATTO 2", "ATTO 3", "SEAL", "SEAL U", "SEAL 6", "DOLPHIN", "DOLPHIN SURF",
+  "SEALION 7", "TANG", "HAN"]
+
+[HONDA]
+nameplates = ["JAZZ", "HR V", "CR V", "CIVIC", "ZR V", "E", "E NY1"]
+
+[LEXUS]
+nameplates = ["LBX"]
+regex = [
+  ['UX ?\d', "UX"], ['ES ?\d', "ES"], ['NX ?\d', "NX"], ['CT ?\d', "CT"], ['RX ?\d', "RX"],
+  ['IS ?\d', "IS"], ['RZ ?\d', "RZ"], ['LS ?\d', "LS"], ['LC ?\d', "LC"], ['RC ?\d', "RC"],
+]
+
+[DS]
+nameplates = ["9"]
+aliases = { "3" = "DS3", "DS3" = "DS3", "4" = "DS4", "DS4" = "DS4", "7" = "DS7", "DS7" = "DS7" }
+
+[JAECOO]
+# The "PHEV" suffix is powertrain text, which rolls up into the nameplate.
+nameplates = ["JAECOO7"]

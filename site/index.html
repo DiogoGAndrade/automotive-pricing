@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Car prices and registration shares</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap">
+      <h1>Car prices and registration shares</h1>
+      <p class="lede">What goes with a new car's list price, and with how often it is registered? An independent portfolio project by Diogo Andrade using open data. It describes associations, not causes.</p>
+      <nav aria-label="Views">
+        <a href="#prices" data-view="prices">Prices in France</a>
+        <a href="#market" data-view="market">Market share</a>
+        <a href="#position" data-view="position">Price and share</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="content" tabindex="-1">
+    <p id="status" role="status">Loading data.</p>
+    <noscript><p>This page needs JavaScript to draw its charts.</p></noscript>
+    <section id="view-prices" class="view" hidden></section>
+    <section id="view-market" class="view" hidden></section>
+    <section id="view-position" class="view" hidden></section>
+  </main>
+
+  <footer class="wrap">
+    <h2>Sources</h2>
+    <ul id="sources"></ul>
+    <p>All figures are this project's own transformations of the sources. No source endorses them. Registrations are not sales, revenue or profit.</p>
+    <p><a href="https://github.com/DiogoGAndrade/automotive-pricing" rel="noreferrer">Code and method on GitHub</a>. Code under the MIT licence; source data keep their own terms.</p>
+  </footer>
+</body>
+</html>

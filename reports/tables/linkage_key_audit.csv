@@ -1,0 +1,4 @@
+key,rows_with_key,rows_total,distinct_keys,share_keys_with_multiple_values,attribute
+type_approval,2439418,2457893,7402,0.427722,commercial model name
+type_approval+variant+version,2439418,2457893,62223,0.00700706,commercial model name
+year+type_approval+variant+version,2439418,2439418,83449,0.625256,catalogue price

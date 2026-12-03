@@ -1,0 +1,36 @@
+# Data: never commit raw or row-level files
+data/raw/
+data/interim/
+data/processed/
+*.parquet
+*.duckdb
+*.csv.gz
+*.zip
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Secrets and personal settings
+.env
+.env.*
+*.key
+.claude/settings.local.json
+.claude/launch.json
+
+# Release candidate and local tooling
+release/
+.wrangler/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+*.log

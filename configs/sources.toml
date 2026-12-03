@@ -1,0 +1,33 @@
+# Retrieval endpoints. Licence and limitation text lives in docs/data_source_register.md.
+
+[study]
+first_year = 2019
+last_full_year = 2025
+eurostat_geos = [
+  "EU27_2020", "AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "EL", "ES", "FI", "FR", "HR",
+  "HU", "IE", "IT", "LT", "LU", "LV", "MT", "NL", "PL", "PT", "RO", "SE", "SI", "SK",
+]
+
+[ademe]
+dataset_id = "ademe-car-labelling"
+metadata_url = "https://data.ademe.fr/data-fair/api/v1/datasets/ademe-car-labelling"
+raw_url = "https://data.ademe.fr/data-fair/api/v1/datasets/ademe-car-labelling/raw"
+
+[rdw]
+vehicles_id = "m9d7-ebf2"
+fuel_id = "8ys7-d773"
+base_url = "https://opendata.rdw.nl/resource"
+metadata_url = "https://opendata.rdw.nl/api/views"
+vehicle_page_size = 50000
+fuel_page_size = 500000
+
+[eurostat]
+base_url = "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data"
+registrations_id = "road_eqr_carpda"
+hicp_id = "prc_hicp_ainr"
+hicp_coicop = "CP07111"
+
+[sdes]
+datafile_rid = "47354cb5-a501-446c-a4f7-1840d6e92f05"
+millesime = "2026-02"
+base_url = "https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datafiles"

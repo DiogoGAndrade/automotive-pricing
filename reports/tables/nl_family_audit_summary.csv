@@ -1,0 +1,6 @@
+status,names,registrations,share_of_registrations
+inspected by assistant,534,1684440,0.6853
+"rule-based, not inspected",616,753116,0.3064
+"unmatched, keeps own name",373,13547,0.0055
+unresolved,7,1319,0.0005
+"names under 10 cars, not listed",2032,5471,0.0022

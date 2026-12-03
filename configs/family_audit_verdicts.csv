@@ -1,0 +1,52 @@
+make,model,verdict,note
+MAZDA,MAZDA2 HYBRID,error corrected,Different car (Toyota Yaris based) sold alongside the Mazda2; median length also differs
+TOYOTA,PRIUS PLUS,error corrected,Seven-seat Prius+ was merged into the Prius
+CITROEN,C4 PICASSO,error corrected,MPV with its own nameplate was merged into the C4
+MINI,JCW COUNTRYMAN ALL4,error corrected,Body is named in the string but was filed as body unknown
+MINI,JCW ACEMAN E,error corrected,Body is named in the string but was filed as body unknown
+AUDI,RS 3 SPORTBACK,error corrected,Spacing variant of RS3
+AUDI,RS 3 LIMOUSINE,error corrected,Spacing variant of RS3
+AUDI,RS 4 AVANT,error corrected,Spacing variant of RS4
+AUDI,RS 5 SPORTBACK,error corrected,Spacing variant of RS5
+AUDI,RS 6 AVANT,error corrected,Spacing variant of RS6
+AUDI,SQ6 SUV E TRON,error corrected,Body variants of SQ6 were kept apart
+AUDI,SQ6 SB E TRON,error corrected,Body variants of SQ6 were kept apart
+PEUGEOT,E RIFTER,error corrected,Electric prefix of the Rifter was not matched
+JAECOO,JAECOO7 PHEV,error corrected,Powertrain suffix split one nameplate
+OPEL,ZAFIRA LIFE,error left (under 50 cars),Large van merged with the unrelated Zafira Tourer MPV
+KIA,CEE D,error left (under 50 cars),Spelling variant of Ceed kept apart
+OMODA,OMODA5 EV,error left (under 50 cars),Powertrain suffix split one nameplate
+DS,N 8,error left (under 50 cars),Same car also spelled NO 8
+OPEL,E COMBO LIFE,error left (under 50 cars),Electric prefix of the Combo was not matched
+OPEL,VIVARO ZAFIRA LIFE,ambiguous,The name carries two nameplates; left under Vivaro
+PEUGEOT,EXPERT TRAVELLER,ambiguous,The name carries two nameplates; left under Expert
+CITROEN,JUMPY SPACETOURER,ambiguous,The name carries two nameplates; left under Jumpy
+PEUGEOT,3008 5008,ambiguous,The name carries two nameplates; left under 3008
+MG,EHS PLUG IN HYBRID,ambiguous,Marketed apart from the HS although closely related
+VOLVO,XC40,ambiguous,Electric XC40 was later renamed EX40; the two names stay apart
+VOLVO,EX40,ambiguous,Renamed from the electric XC40; the two names stay apart
+VOLVO,C40,ambiguous,Renamed EC40; the two names stay apart
+VOLVO,EC40,ambiguous,Renamed from C40; the two names stay apart
+AUDI,E TRON 55,ambiguous,Later renamed Q8 e-tron; the two names stay apart
+AUDI,E TRON 50,ambiguous,Later renamed Q8 e-tron; the two names stay apart
+AUDI,E TRON,ambiguous,Later renamed Q8 e-tron; the two names stay apart
+AUDI,Q8 55 E TRON,ambiguous,Electric successor of the e-tron shares the Q8 family with the combustion Q8
+AUDI,Q8 50 E TRON,ambiguous,Electric successor of the e-tron shares the Q8 family with the combustion Q8
+FORD,EXPLORER,ambiguous,Two unrelated cars share the name; only powertrain keeps them apart
+RENAULT,SCENIC E TECH ELECTRIC,ambiguous,New electric car shares the name of the older MPV
+RENAULT,SCENIC,ambiguous,Older MPV shares the name of the new electric car
+BMW,218I ACTIVE TOURER,ambiguous,The 2 Series family mixes MPV and coupe bodies
+BMW,218I GRAN TOURER,ambiguous,The 2 Series family mixes MPV and coupe bodies
+BMW,218I,ambiguous,The 2 Series family mixes MPV and coupe bodies
+MERCEDES-BENZ,EQE 300,ambiguous,The name does not say saloon or SUV
+MERCEDES-BENZ,EQE 350+,ambiguous,The name does not say saloon or SUV
+FIAT,ABARTH 500,ambiguous,Abarth also appears as its own make in the register
+SEAT,CUPRA ATECA,ambiguous,Cupra car registered under the Seat make
+DS,N 4,ambiguous,Likely the renamed DS4; the two names stay apart
+MINI,JOHN COOPER WORKS,unresolved,No body named
+MINI,JCW,unresolved,No body named
+MINI,JCW E,unresolved,No body named
+MINI,JOHN COOPER WORKS GP,unresolved,No body named
+SMART,EQ FORTWO COUPE,unresolved,Body variants stay apart; no rules for this make
+SMART,EQ FORTWO CABRIO,unresolved,Body variants stay apart; no rules for this make
+NIO,ET5 TOURING,unresolved,Body variant stays apart; no rules for this make

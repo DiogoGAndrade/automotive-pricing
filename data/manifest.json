@@ -1,0 +1,1331 @@
+{
+  "files": {
+    "data/raw/ademe_car_labelling/ademe-car-labelling.csv": {
+      "bytes": 1133403,
+      "data_updated_at": "2026-11-15T00:00:32.326Z",
+      "dataset_id": "ademe-car-labelling",
+      "params": {},
+      "retrieved_at": "2026-12-02T23:50:45+00:00",
+      "sha256": "3e1c25363bebcd910327f617a392fb1bceb9f7a027317a03114d93de70136a0b",
+      "url": "https://data.ademe.fr/data-fair/api/v1/datasets/ademe-car-labelling/raw"
+    },
+    "data/raw/ademe_car_labelling/metadata.json": {
+      "bytes": 19485,
+      "params": {},
+      "retrieved_at": "2026-12-02T23:50:45+00:00",
+      "sha256": "ad23e2a9dbd8dd72998edd9d748b3a5918fc46ad2f40c45bcac0040c62b16562",
+      "url": "https://data.ademe.fr/data-fair/api/v1/datasets/ademe-car-labelling"
+    },
+    "data/raw/eurostat/prc_hicp_ainr_cp07111.json": {
+      "bytes": 9345,
+      "dataset_id": "prc_hicp_ainr",
+      "params": {
+        "coicop18": "CP07111",
+        "format": "JSON",
+        "geo": [
+          "EU27_2020",
+          "AT",
+          "BE",
+          "BG",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "EL",
+          "ES",
+          "FI",
+          "FR",
+          "HR",
+          "HU",
+          "IE",
+          "IT",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ],
+        "lang": "EN",
+        "sinceTimePeriod": "2019"
+      },
+      "retrieved_at": "2026-12-02T23:50:49+00:00",
+      "sha256": "a5d5c72332e280c822c9181581a9aa721ec36125aa3819c6929f27201bd4d1ee",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_ainr"
+    },
+    "data/raw/eurostat/road_eqr_carpda.json": {
+      "bytes": 42943,
+      "dataset_id": "road_eqr_carpda",
+      "params": {
+        "format": "JSON",
+        "geo": [
+          "EU27_2020",
+          "AT",
+          "BE",
+          "BG",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "EL",
+          "ES",
+          "FI",
+          "FR",
+          "HR",
+          "HU",
+          "IE",
+          "IT",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ],
+        "lang": "EN",
+        "sinceTimePeriod": "2019"
+      },
+      "retrieved_at": "2026-12-02T23:50:47+00:00",
+      "sha256": "1c21484d1221499aa4dc0d1ab50cc0748f48ed0f258dbdfaee50a7d9ed16a480",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/road_eqr_carpda"
+    },
+    "data/raw/rdw/8ys7-d773.json": {
+      "bytes": 17758,
+      "params": {},
+      "retrieved_at": "2026-12-02T23:50:27+00:00",
+      "sha256": "b6368ba584a8702971af8c372aae91b7a810656c3d132fdc230bab140819c6a8",
+      "url": "https://opendata.rdw.nl/api/views/8ys7-d773.json"
+    },
+    "data/raw/rdw/fuel_000.csv.gz": {
+      "bytes": 2118804,
+      "params": {
+        "$limit": 500000,
+        "$offset": 0,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:55:43+00:00",
+      "rows": 500000,
+      "sha256": "420a591cf11e835dcfe185d68f9ed65dd9b132725991ce6ab4a54c93fc050533",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_001.csv.gz": {
+      "bytes": 2055058,
+      "params": {
+        "$limit": 500000,
+        "$offset": 500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:55:52+00:00",
+      "rows": 500000,
+      "sha256": "87539b64af6af44c0c3698fc9b0ffc3c377d7c9799815c50dc6e7310389d40a2",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_002.csv.gz": {
+      "bytes": 2052101,
+      "params": {
+        "$limit": 500000,
+        "$offset": 1000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:56:16+00:00",
+      "rows": 500000,
+      "sha256": "dfe9bbead5dc5dba808cb581267b8c5ffc6c1698ddb95b883228eddb7fcf110f",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_003.csv.gz": {
+      "bytes": 2055982,
+      "params": {
+        "$limit": 500000,
+        "$offset": 1500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:56:26+00:00",
+      "rows": 500000,
+      "sha256": "360b7fe88d197f7d23700e5948b0d87ca323f540efdf96f47d4520670f2b6174",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_004.csv.gz": {
+      "bytes": 2052613,
+      "params": {
+        "$limit": 500000,
+        "$offset": 2000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:56:42+00:00",
+      "rows": 500000,
+      "sha256": "9eb49f2f0362c5db0d4ef21c98dac7107d7c864a3bf33ca0cd12cc815b57e9e7",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_005.csv.gz": {
+      "bytes": 2055464,
+      "params": {
+        "$limit": 500000,
+        "$offset": 2500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:56:53+00:00",
+      "rows": 500000,
+      "sha256": "0c3ebc3b36d6a77d2a83b553f90c8e5f49c415b511d41abbdadaccb3bbcc8754",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_006.csv.gz": {
+      "bytes": 2053211,
+      "params": {
+        "$limit": 500000,
+        "$offset": 3000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:57:00+00:00",
+      "rows": 500000,
+      "sha256": "c398ebdff2b53020476bc2b687d98fc5ae3aea0b99170d858fe87c2208ee46f3",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_007.csv.gz": {
+      "bytes": 2055285,
+      "params": {
+        "$limit": 500000,
+        "$offset": 3500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:57:08+00:00",
+      "rows": 500000,
+      "sha256": "1480e60bb86733a820d4fc061a5fd7b72debb6eb599f5aedd47d72f0ccb2fe61",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_008.csv.gz": {
+      "bytes": 2066411,
+      "params": {
+        "$limit": 500000,
+        "$offset": 4000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:57:36+00:00",
+      "rows": 500000,
+      "sha256": "c6d6a3abfb9e5a579f3a258b6496389cd3466a676bcc52c1a3b16bfaf1e7b440",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_009.csv.gz": {
+      "bytes": 2064191,
+      "params": {
+        "$limit": 500000,
+        "$offset": 4500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:58:10+00:00",
+      "rows": 500000,
+      "sha256": "36434c3fbc3d0738a436fb3e696a78ad7dd236f87633956800f8687c5d97413d",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_010.csv.gz": {
+      "bytes": 1894040,
+      "params": {
+        "$limit": 500000,
+        "$offset": 5000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:58:33+00:00",
+      "rows": 500000,
+      "sha256": "a3530f1a4337ea516a13d01efd194ee79c931aab3b4cbfefd39316a104833639",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_011.csv.gz": {
+      "bytes": 1787864,
+      "params": {
+        "$limit": 500000,
+        "$offset": 5500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:58:49+00:00",
+      "rows": 500000,
+      "sha256": "9069d63b27b686a81e6c0b8501d3295bbc4b5395b3250e0715aa30fba8daba5d",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_012.csv.gz": {
+      "bytes": 1898675,
+      "params": {
+        "$limit": 500000,
+        "$offset": 6000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:58:58+00:00",
+      "rows": 500000,
+      "sha256": "86df4afbb77075ed516ffb6123236d72d671eae24b12b5597763e7ed53662a86",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_013.csv.gz": {
+      "bytes": 2510730,
+      "params": {
+        "$limit": 500000,
+        "$offset": 6500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:59:11+00:00",
+      "rows": 500000,
+      "sha256": "025308a602a2c4033a5b813494edddc918c72c9dd4fe700128191134610aedaf",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_014.csv.gz": {
+      "bytes": 2491028,
+      "params": {
+        "$limit": 500000,
+        "$offset": 7000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:59:28+00:00",
+      "rows": 500000,
+      "sha256": "bce9d0cfd0b697356f83e406d3e5df234146a8e53e6b4d2f83c7dee5bb63c216",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_015.csv.gz": {
+      "bytes": 2571942,
+      "params": {
+        "$limit": 500000,
+        "$offset": 7500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:59:38+00:00",
+      "rows": 500000,
+      "sha256": "35349e7938d41f74ba465419069cbad84f2e26db361657681e052b717abd85d9",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_016.csv.gz": {
+      "bytes": 2505959,
+      "params": {
+        "$limit": 500000,
+        "$offset": 8000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-02T23:59:53+00:00",
+      "rows": 500000,
+      "sha256": "09c04921b242fd0267fa33fffbdb2737705343d3f3106cb1402e2b7559f32c4d",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_017.csv.gz": {
+      "bytes": 2589387,
+      "params": {
+        "$limit": 500000,
+        "$offset": 8500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:00:20+00:00",
+      "rows": 500000,
+      "sha256": "3b0e86fbef403d22d40dd6fa1a954ad29999e7944d011bb6ce751dbcb04ffe83",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_018.csv.gz": {
+      "bytes": 2513355,
+      "params": {
+        "$limit": 500000,
+        "$offset": 9000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:00:33+00:00",
+      "rows": 500000,
+      "sha256": "a2a9324e9dc614767451e0b9f01b07e7d9f75c66f1864582ac5d21ad969c7a5f",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_019.csv.gz": {
+      "bytes": 2614379,
+      "params": {
+        "$limit": 500000,
+        "$offset": 9500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:01:03+00:00",
+      "rows": 500000,
+      "sha256": "30954eb12b218997001c59acee498e9387ba3249446be85a5efa7d31d018923e",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_020.csv.gz": {
+      "bytes": 2569867,
+      "params": {
+        "$limit": 500000,
+        "$offset": 10000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:01:24+00:00",
+      "rows": 500000,
+      "sha256": "fe28511cc1cda92a3029b6a755d764aada68d6fb9c595924ac8cfdaa1fa4dc47",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_021.csv.gz": {
+      "bytes": 2644461,
+      "params": {
+        "$limit": 500000,
+        "$offset": 10500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:02:20+00:00",
+      "rows": 500000,
+      "sha256": "b81188e0477b1daf1987ea77aa989636aadbb67af97398b40ba7ef6b87bd2a5c",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_022.csv.gz": {
+      "bytes": 2016573,
+      "params": {
+        "$limit": 500000,
+        "$offset": 11000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:02:33+00:00",
+      "rows": 500000,
+      "sha256": "554800c36a365d3e6ca3eb6e2218a94bb34b342d0379128ba345f89f7969a89b",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_023.csv.gz": {
+      "bytes": 2620013,
+      "params": {
+        "$limit": 500000,
+        "$offset": 11500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:02:55+00:00",
+      "rows": 500000,
+      "sha256": "818180450bb46e33ea3f7a4084e3d1eabafebedd932ae0f5de466da4ce78e551",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_024.csv.gz": {
+      "bytes": 2474934,
+      "params": {
+        "$limit": 500000,
+        "$offset": 12000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:03:16+00:00",
+      "rows": 500000,
+      "sha256": "7a03d9b29dfb2cbf0091748b50c01bfca1ede711f7c122fe0081c20eacf119d2",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_025.csv.gz": {
+      "bytes": 2399036,
+      "params": {
+        "$limit": 500000,
+        "$offset": 12500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:04:03+00:00",
+      "rows": 500000,
+      "sha256": "a4a764c3a8d7a2a5f88564871a302c0fc0b2950a49f6ecb425de9533cce04c41",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_026.csv.gz": {
+      "bytes": 2349751,
+      "params": {
+        "$limit": 500000,
+        "$offset": 13000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:04:18+00:00",
+      "rows": 500000,
+      "sha256": "81b3e92b31eff88fc4de80e55643e90fca8133a1780e3b642ca97e86cde26c04",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_027.csv.gz": {
+      "bytes": 2411052,
+      "params": {
+        "$limit": 500000,
+        "$offset": 13500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:04:58+00:00",
+      "rows": 500000,
+      "sha256": "cd59a09d8deb6d2059f92ea0bbfa2f62af1ddb89586f31c3d91afa16fa9720d9",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_028.csv.gz": {
+      "bytes": 2250753,
+      "params": {
+        "$limit": 500000,
+        "$offset": 14000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:05:30+00:00",
+      "rows": 500000,
+      "sha256": "88317b0a3f93ceb5bb6ea46f20808ea6d912d49f85b78c61220d299a6f8a465f",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_029.csv.gz": {
+      "bytes": 1825184,
+      "params": {
+        "$limit": 500000,
+        "$offset": 14500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:05:55+00:00",
+      "rows": 500000,
+      "sha256": "d99430db4385f7410a6aab872b2c62893a859bdb6095036c744fe453c2bf9536",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_030.csv.gz": {
+      "bytes": 2351856,
+      "params": {
+        "$limit": 500000,
+        "$offset": 15000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:06:16+00:00",
+      "rows": 500000,
+      "sha256": "4c4de10a402c25e6409c9b72b25bb3b318ff0e75178d393c49eb49949bebd76c",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_031.csv.gz": {
+      "bytes": 2273548,
+      "params": {
+        "$limit": 500000,
+        "$offset": 15500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:06:32+00:00",
+      "rows": 500000,
+      "sha256": "2f30d76b89e2f1e2d10b994f148cf2e87fefab8c38be886e1c2c6e33c3cb6c5a",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_032.csv.gz": {
+      "bytes": 2607998,
+      "params": {
+        "$limit": 500000,
+        "$offset": 16000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:06:48+00:00",
+      "rows": 500000,
+      "sha256": "e1af3c0f874b79f2baca1680ed80e12f446558311c0b7454e64df5968eff30fe",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_033.csv.gz": {
+      "bytes": 2535131,
+      "params": {
+        "$limit": 500000,
+        "$offset": 16500000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:07:10+00:00",
+      "rows": 500000,
+      "sha256": "5c2e0caeb33e9a33dc11a228171e7a256b788baf9193c2dc785e0b9c253af36a",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/fuel_034.csv.gz": {
+      "bytes": 398585,
+      "params": {
+        "$limit": 500000,
+        "$offset": 17000000,
+        "$order": "kenteken,brandstof_volgnummer",
+        "$select": "kenteken,brandstof_volgnummer,brandstof_omschrijving,klasse_hybride_elektrisch_voertuig,nettomaximumvermogen,netto_max_vermogen_elektrisch,nominaal_continu_maximumvermogen,emissie_co2_gecombineerd_wltp,emis_co2_gewogen_gecombineerd_wltp,actie_radius_enkel_elektrisch_wltp"
+      },
+      "retrieved_at": "2026-12-03T00:07:21+00:00",
+      "rows": 85228,
+      "sha256": "7915d288b0de0ebc40ca49bb31f75e77bd0af2d9573525a3e745cd288274a42e",
+      "url": "https://opendata.rdw.nl/resource/8ys7-d773.csv"
+    },
+    "data/raw/rdw/m9d7-ebf2.json": {
+      "bytes": 33081,
+      "params": {},
+      "retrieved_at": "2026-12-02T23:50:26+00:00",
+      "sha256": "390369006c53e589ddcc93fbcfb5171aaca149593774e1551140da8c5864b3f6",
+      "url": "https://opendata.rdw.nl/api/views/m9d7-ebf2.json"
+    },
+    "data/raw/rdw/vehicles_2019_000.csv.gz": {
+      "bytes": 993631,
+      "params": {
+        "$limit": 50000,
+        "$offset": 0,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20190101 and 20191231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:50:32+00:00",
+      "rows": 50000,
+      "sha256": "b0f255f2296045216a085e0adc9e9df30d2d1f123ae0cebb55c315986c4e7f1a",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2019_001.csv.gz": {
+      "bytes": 979669,
+      "params": {
+        "$limit": 50000,
+        "$offset": 50000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20190101 and 20191231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:50:36+00:00",
+      "rows": 50000,
+      "sha256": "c51d4d178d3c4c0d042ebfbfe326a22c6989dac4266e043b946c0ed281f1fd24",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2019_002.csv.gz": {
+      "bytes": 934299,
+      "params": {
+        "$limit": 50000,
+        "$offset": 100000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20190101 and 20191231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:50:42+00:00",
+      "rows": 50000,
+      "sha256": "fc91b6c5741be09efe69d9e9c7d813e316274b30dbe421e1aaeebba550d947a0",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2019_003.csv.gz": {
+      "bytes": 881741,
+      "params": {
+        "$limit": 50000,
+        "$offset": 150000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20190101 and 20191231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:50:50+00:00",
+      "rows": 50000,
+      "sha256": "3be7e27dc37aa98e521d17781215e99b8d355fe015c55f28c5d1357a608f8447",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2019_004.csv.gz": {
+      "bytes": 883385,
+      "params": {
+        "$limit": 50000,
+        "$offset": 200000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20190101 and 20191231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:50:54+00:00",
+      "rows": 50000,
+      "sha256": "3e9a4742da0fc900943ecbd2737cf3dfb2868b0e8d91d6217465eef7a60bbfc9",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2019_005.csv.gz": {
+      "bytes": 917315,
+      "params": {
+        "$limit": 50000,
+        "$offset": 250000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20190101 and 20191231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:50:58+00:00",
+      "rows": 50000,
+      "sha256": "94eb7ed96f15b6dd839671aa3a2af408350d4ce2f0248bc2c1cdc9d2560b89ac",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2019_006.csv.gz": {
+      "bytes": 871160,
+      "params": {
+        "$limit": 50000,
+        "$offset": 300000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20190101 and 20191231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:51:02+00:00",
+      "rows": 50000,
+      "sha256": "b7e5e914a768218940b544c8902ceeb04b108fc64389680767ced06abccacdae",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2019_007.csv.gz": {
+      "bytes": 693135,
+      "params": {
+        "$limit": 50000,
+        "$offset": 350000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20190101 and 20191231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:51:07+00:00",
+      "rows": 37413,
+      "sha256": "271da1d4d57af310137528e544b0bc67c9cefa7d4e000f546401ed99b429cfd2",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2020_000.csv.gz": {
+      "bytes": 1039925,
+      "params": {
+        "$limit": 50000,
+        "$offset": 0,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20200101 and 20201231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:51:15+00:00",
+      "rows": 50000,
+      "sha256": "994929ab6027e710512d3c1c2d8ec8b0883dfbacbf97174039ac7c2ba0d4fd28",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2020_001.csv.gz": {
+      "bytes": 1080539,
+      "params": {
+        "$limit": 50000,
+        "$offset": 50000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20200101 and 20201231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:51:22+00:00",
+      "rows": 50000,
+      "sha256": "a645f0cf2393ab5764ea7ab78022de3ad20cb90aff2694ac4375ed115ca1d041",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2020_002.csv.gz": {
+      "bytes": 1081948,
+      "params": {
+        "$limit": 50000,
+        "$offset": 100000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20200101 and 20201231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:51:31+00:00",
+      "rows": 50000,
+      "sha256": "5b86849746fde343501523e458fb956b68783cb8c65bc237d31f4b9f7b56162b",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2020_003.csv.gz": {
+      "bytes": 1038962,
+      "params": {
+        "$limit": 50000,
+        "$offset": 150000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20200101 and 20201231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:51:40+00:00",
+      "rows": 50000,
+      "sha256": "e055633b4350b5cf1f9df99b12971dc7a6c458d0ad10f13dbbc1367a74305561",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2020_004.csv.gz": {
+      "bytes": 1065911,
+      "params": {
+        "$limit": 50000,
+        "$offset": 200000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20200101 and 20201231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:51:47+00:00",
+      "rows": 50000,
+      "sha256": "f89de74800e09b3aa9dacee8effb1bb4c4e5b6f403fd23a764ee24dc88f1cd1f",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2020_005.csv.gz": {
+      "bytes": 938521,
+      "params": {
+        "$limit": 50000,
+        "$offset": 250000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20200101 and 20201231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:51:55+00:00",
+      "rows": 50000,
+      "sha256": "6574b93e834dfcaf016513659039c9be7875f490bea5e07fe13fd1d7fc363362",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2020_006.csv.gz": {
+      "bytes": 488127,
+      "params": {
+        "$limit": 50000,
+        "$offset": 300000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20200101 and 20201231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:51:59+00:00",
+      "rows": 31043,
+      "sha256": "a70bec0e1ac5f643f9825d8ff759e8859d9464d4521aa8fffb7295a3ae3dfd27",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2021_000.csv.gz": {
+      "bytes": 1104473,
+      "params": {
+        "$limit": 50000,
+        "$offset": 0,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20210101 and 20211231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:52:04+00:00",
+      "rows": 50000,
+      "sha256": "5b3831764f1773901a4251493c958dba174f6bc386b7e51a7e36048b1e1a0ae3",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2021_001.csv.gz": {
+      "bytes": 1103282,
+      "params": {
+        "$limit": 50000,
+        "$offset": 50000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20210101 and 20211231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:52:09+00:00",
+      "rows": 50000,
+      "sha256": "fd532010e670b8f7392c3d1640d10dfacf589c4a4c57ab02ba6b0a36144d0202",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2021_002.csv.gz": {
+      "bytes": 1094463,
+      "params": {
+        "$limit": 50000,
+        "$offset": 100000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20210101 and 20211231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:52:17+00:00",
+      "rows": 50000,
+      "sha256": "96d25c9e9e0e026064e64f2613cb7618d50d51f97fe362925be1c63ab3685c12",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2021_003.csv.gz": {
+      "bytes": 1079551,
+      "params": {
+        "$limit": 50000,
+        "$offset": 150000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20210101 and 20211231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:52:23+00:00",
+      "rows": 50000,
+      "sha256": "1edef83c7050d84447f37f7b28d513cc3319cfb7ca93accbf557b7ec7e4fec00",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2021_004.csv.gz": {
+      "bytes": 977746,
+      "params": {
+        "$limit": 50000,
+        "$offset": 200000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20210101 and 20211231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:52:32+00:00",
+      "rows": 50000,
+      "sha256": "b203cce00feacb496807ccc043931c7f2aba934335ac0e8c66c78fd5606ec0b5",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2021_005.csv.gz": {
+      "bytes": 948045,
+      "params": {
+        "$limit": 50000,
+        "$offset": 250000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20210101 and 20211231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:52:37+00:00",
+      "rows": 50000,
+      "sha256": "78c2f3d14405604345262b8f128dd634921e95df84f75981493d8db790b87f04",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2021_006.csv.gz": {
+      "bytes": 138538,
+      "params": {
+        "$limit": 50000,
+        "$offset": 300000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20210101 and 20211231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:52:41+00:00",
+      "rows": 7001,
+      "sha256": "33a643f09725395556528f4bd99896f812dfd40d39dadec0d395ed0e1925eca5",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2022_000.csv.gz": {
+      "bytes": 1049065,
+      "params": {
+        "$limit": 50000,
+        "$offset": 0,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20220101 and 20221231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:52:47+00:00",
+      "rows": 50000,
+      "sha256": "e48ce7127aeacc604e1ce584fe788696b4bc912d8168415e0060ebd8c28e41b0",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2022_001.csv.gz": {
+      "bytes": 1081676,
+      "params": {
+        "$limit": 50000,
+        "$offset": 50000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20220101 and 20221231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:52:52+00:00",
+      "rows": 50000,
+      "sha256": "e1f06016dd6d7e34ba075defb822b67d822159f525b2f846fdefb945c5f4fc1a",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2022_002.csv.gz": {
+      "bytes": 1078066,
+      "params": {
+        "$limit": 50000,
+        "$offset": 100000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20220101 and 20221231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:52:59+00:00",
+      "rows": 50000,
+      "sha256": "d839c8f250bbe5d1eb2f2f430488b8243ae9f97731a9a7cd64a39fb7bf54cf9e",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2022_003.csv.gz": {
+      "bytes": 1035920,
+      "params": {
+        "$limit": 50000,
+        "$offset": 150000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20220101 and 20221231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:53:07+00:00",
+      "rows": 50000,
+      "sha256": "cb31fd2aa113c0ec71e31dd68b874a9178b7241aed4c891fd09bb75700adee1c",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2022_004.csv.gz": {
+      "bytes": 1027002,
+      "params": {
+        "$limit": 50000,
+        "$offset": 200000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20220101 and 20221231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:53:13+00:00",
+      "rows": 50000,
+      "sha256": "a67b88321471847945d4c73083a034adbc81fbabc506c654f50717c97ad97346",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2022_005.csv.gz": {
+      "bytes": 994055,
+      "params": {
+        "$limit": 50000,
+        "$offset": 250000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20220101 and 20221231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:53:18+00:00",
+      "rows": 50000,
+      "sha256": "d0764fa3ef2f63dceff9de760f9d26953d71b3aa652218fceb678401e9905cd5",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2022_006.csv.gz": {
+      "bytes": 42083,
+      "params": {
+        "$limit": 50000,
+        "$offset": 300000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20220101 and 20221231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:53:20+00:00",
+      "rows": 2971,
+      "sha256": "d3f0e3c758c015412408a5cfa685d74d77577700b35352ff73244cc3a30aa50a",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2023_000.csv.gz": {
+      "bytes": 1010590,
+      "params": {
+        "$limit": 50000,
+        "$offset": 0,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20230101 and 20231231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:53:28+00:00",
+      "rows": 50000,
+      "sha256": "5a6447bff91a9a5ef7200c5e874ceb79a45a96ffb3ce8dc3b7d6074e88bf6040",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2023_001.csv.gz": {
+      "bytes": 1009439,
+      "params": {
+        "$limit": 50000,
+        "$offset": 50000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20230101 and 20231231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:53:34+00:00",
+      "rows": 50000,
+      "sha256": "28f91c5c672ad6a22e41bad49d83ef90a94cab81c80240892b817f3f012659d9",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2023_002.csv.gz": {
+      "bytes": 1015540,
+      "params": {
+        "$limit": 50000,
+        "$offset": 100000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20230101 and 20231231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:53:39+00:00",
+      "rows": 50000,
+      "sha256": "674223dc36daefea8269a6610d2767875f059c4fad77798510ca3038c8af1c1a",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2023_003.csv.gz": {
+      "bytes": 998662,
+      "params": {
+        "$limit": 50000,
+        "$offset": 150000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20230101 and 20231231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:53:47+00:00",
+      "rows": 50000,
+      "sha256": "4f53aa355e26bdc530d92df7cfc7106217a0497f9c94063f307180f20ad3f16e",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2023_004.csv.gz": {
+      "bytes": 987284,
+      "params": {
+        "$limit": 50000,
+        "$offset": 200000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20230101 and 20231231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:53:52+00:00",
+      "rows": 50000,
+      "sha256": "8d721cc7e465974c7aa5aa77dc08b691f712e39020a5e235df6cdf47d6f9718e",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2023_005.csv.gz": {
+      "bytes": 971384,
+      "params": {
+        "$limit": 50000,
+        "$offset": 250000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20230101 and 20231231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:53:57+00:00",
+      "rows": 50000,
+      "sha256": "37740b53f6ed64edf5d413f1451405e097276c8d02103fe3bedc7a2128cbd934",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2023_006.csv.gz": {
+      "bytes": 967050,
+      "params": {
+        "$limit": 50000,
+        "$offset": 300000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20230101 and 20231231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:54:03+00:00",
+      "rows": 50000,
+      "sha256": "4f802835bfe7e53c90c29e1d3d53ecf3380893f40310401eb098eff258904180",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2023_007.csv.gz": {
+      "bytes": 253279,
+      "params": {
+        "$limit": 50000,
+        "$offset": 350000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20230101 and 20231231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:54:07+00:00",
+      "rows": 13205,
+      "sha256": "b7fe298302cd31c496b9037930f7eeefb35ce1655fac1fc0166381dd0c974439",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2024_000.csv.gz": {
+      "bytes": 922071,
+      "params": {
+        "$limit": 50000,
+        "$offset": 0,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20240101 and 20241231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:54:13+00:00",
+      "rows": 50000,
+      "sha256": "31fb24d42170e7fd6de997c75dfca3a9a2a6332a2fb27818a8162242f30f9bea",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2024_001.csv.gz": {
+      "bytes": 922784,
+      "params": {
+        "$limit": 50000,
+        "$offset": 50000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20240101 and 20241231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:54:19+00:00",
+      "rows": 50000,
+      "sha256": "11a62ae8236b8a3dd8f8c0c1df54dd11cd8bce2e3a8b8b814162fd00413d769d",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2024_002.csv.gz": {
+      "bytes": 911843,
+      "params": {
+        "$limit": 50000,
+        "$offset": 100000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20240101 and 20241231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:54:24+00:00",
+      "rows": 50000,
+      "sha256": "d2e341c7a6fc9e53fe23ee5dd61884eecb647e002f38bd429f29cae6b90a057c",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2024_003.csv.gz": {
+      "bytes": 868630,
+      "params": {
+        "$limit": 50000,
+        "$offset": 150000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20240101 and 20241231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:54:29+00:00",
+      "rows": 50000,
+      "sha256": "cf1da8bf9878c9314417b239e584eb929672db3b46cb7e770f913cf6f2fbbb91",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2024_004.csv.gz": {
+      "bytes": 970573,
+      "params": {
+        "$limit": 50000,
+        "$offset": 200000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20240101 and 20241231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:54:34+00:00",
+      "rows": 50000,
+      "sha256": "98090d4d7cc144071e32141f2a492b4f05cd9cbd97ef1baee213cd8e3fd18403",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2024_005.csv.gz": {
+      "bytes": 994749,
+      "params": {
+        "$limit": 50000,
+        "$offset": 250000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20240101 and 20241231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:54:39+00:00",
+      "rows": 50000,
+      "sha256": "1e8812b33360811e83e7fb434ac97ef54187f4836feb30ef49924e2365797c32",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2024_006.csv.gz": {
+      "bytes": 967293,
+      "params": {
+        "$limit": 50000,
+        "$offset": 300000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20240101 and 20241231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:54:44+00:00",
+      "rows": 50000,
+      "sha256": "c58ba371acd00e4fc02de7465e69fb9602faece13e23ae94c6c9807c75b331db",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2024_007.csv.gz": {
+      "bytes": 520670,
+      "params": {
+        "$limit": 50000,
+        "$offset": 350000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20240101 and 20241231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:54:48+00:00",
+      "rows": 27710,
+      "sha256": "9e85f8049462358e9a7cdbf501fcda751efd29eb8162600d92c7c759c90207aa",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2025_000.csv.gz": {
+      "bytes": 886330,
+      "params": {
+        "$limit": 50000,
+        "$offset": 0,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20250101 and 20251231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:54:53+00:00",
+      "rows": 50000,
+      "sha256": "1a4a36fbc8c5b442cfc8430885b4ce3781cfcc462603757b7f304bb27b7e8872",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2025_001.csv.gz": {
+      "bytes": 948515,
+      "params": {
+        "$limit": 50000,
+        "$offset": 50000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20250101 and 20251231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:55:00+00:00",
+      "rows": 50000,
+      "sha256": "e550807fdb551434b22f3fb4ff63d61bd380a1d609989202bab043617cf5093f",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2025_002.csv.gz": {
+      "bytes": 964973,
+      "params": {
+        "$limit": 50000,
+        "$offset": 100000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20250101 and 20251231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:55:05+00:00",
+      "rows": 50000,
+      "sha256": "5e07a36d6727eb59a7f2cf0d644ada59645e4d7cd23272bd1ce6bb1a74f9708a",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2025_003.csv.gz": {
+      "bytes": 889551,
+      "params": {
+        "$limit": 50000,
+        "$offset": 150000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20250101 and 20251231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:55:10+00:00",
+      "rows": 50000,
+      "sha256": "d1710ef009a8d74914d33d91b14a58a9dc9da1a344af99cab51cc881686b303b",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2025_004.csv.gz": {
+      "bytes": 974274,
+      "params": {
+        "$limit": 50000,
+        "$offset": 200000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20250101 and 20251231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:55:19+00:00",
+      "rows": 50000,
+      "sha256": "366c077d6e2ae028410a34c5037a00a5beebc17ec913fd134cd4020db1ec1e06",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2025_005.csv.gz": {
+      "bytes": 928930,
+      "params": {
+        "$limit": 50000,
+        "$offset": 250000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20250101 and 20251231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:55:26+00:00",
+      "rows": 50000,
+      "sha256": "82a679e4f28b7d102d379fa9702a0712755562d0e798cc5e60c24dc33ea6a309",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2025_006.csv.gz": {
+      "bytes": 890804,
+      "params": {
+        "$limit": 50000,
+        "$offset": 300000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20250101 and 20251231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:55:30+00:00",
+      "rows": 50000,
+      "sha256": "d4f7d89778bb925f475e550a89fe1ca12533d25f049ae3e0e90c1f27276ceeb7",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/rdw/vehicles_2025_007.csv.gz": {
+      "bytes": 604147,
+      "params": {
+        "$limit": 50000,
+        "$offset": 350000,
+        "$order": "kenteken",
+        "$select": "kenteken,merk,handelsbenaming,inrichting,datum_eerste_toelating,catalogusprijs,bruto_bpm,cilinderinhoud,massa_ledig_voertuig,lengte,europese_voertuigcategorie,typegoedkeuringsnummer,variant,uitvoering,export_indicator,taxi_indicator",
+        "$where": "voertuigsoort='Personenauto' AND datum_eerste_toelating between 20250101 and 20251231 AND datum_eerste_toelating = datum_eerste_tenaamstelling_in_nederland"
+      },
+      "retrieved_at": "2026-12-02T23:55:33+00:00",
+      "rows": 38550,
+      "sha256": "5d7d8cfe34df8612b25bb959bfe00b7fb04606512834e454d7f888e455a8d9d9",
+      "url": "https://opendata.rdw.nl/resource/m9d7-ebf2.csv"
+    },
+    "data/raw/sdes/new_vp_by_commune.csv": {
+      "bytes": 40886340,
+      "dataset_id": "47354cb5-a501-446c-a4f7-1840d6e92f05",
+      "millesime": "2026-02",
+      "params": {
+        "GROUPE": "eq:VP",
+        "millesime": "2026-02",
+        "withColumnDescription": "false",
+        "withColumnName": "true",
+        "withColumnUnit": "false"
+      },
+      "retrieved_at": "2026-12-02T23:51:00+00:00",
+      "sha256": "1fda92cce0fb55dabd6e122e43342ab0195278ee3aa38d2d0df262e41dd22909",
+      "url": "https://data.statistiques.developpement-durable.gouv.fr/dido/api/v1/datafiles/47354cb5-a501-446c-a4f7-1840d6e92f05/csv"
+    }
+  }
+}
