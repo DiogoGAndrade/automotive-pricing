@@ -1,5 +1,7 @@
 # Automotive Pricing & Market Share
 
+**[Live demo](https://automotive-pricing.pages.dev)**
+
 What goes with a new car's list price, and with how often it is registered? An independent
 portfolio project by Diogo Andrade, built only on free public data. It describes
 **associations, not causes**: it does not say what sets prices or market shares.
