@@ -1,10 +1,22 @@
 # Automotive Pricing & Market Share
 
-**[Live demo](https://automotive-pricing.pages.dev)**
+[![CI](https://github.com/DiogoGAndrade/automotive-pricing/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/DiogoGAndrade/automotive-pricing/actions/workflows/ci.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-5c5a54)](LICENSE)
+![Python 3.11+](https://img.shields.io/badge/python-3.11+-5c5a54)
 
-What goes with a new car's list price, and with how often it is registered? An independent
-portfolio project by Diogo Andrade, built only on free public data. It describes
-**associations, not causes**: it does not say what sets prices or market shares.
+**[Live demo](https://automotive-pricing.pages.dev)** · [Case study](https://diogo-andrade-portfolio.dcsgandrade.workers.dev/projects/automotive-pricing/) · [Evaluation protocol](docs/evaluation_protocol.md)
+
+What goes with a new car's list price, and with how often it is registered?
+
+| | |
+|---|---|
+| **Problem** | List prices and registration shares are public, but spread over sources that do not line up. |
+| **Solution** | A reproducible pipeline over four open sources, a price model tested on unseen model families, and a static web application. |
+| **Result** | Median error of €3,140 on model families never seen in training, against €11,838 for guessing the typical price. |
+| **Data** | Real open data from ADEME, RDW, SDES and Eurostat. The tests use small synthetic inputs. |
+| **Limits** | **Associations, not causes.** One French price snapshot, so this is not a forecast. |
+
+An independent portfolio project by Diogo Andrade, built only on free public data.
 
 ![The price view of the web application](docs/screenshots/prices-desktop.png)
 
